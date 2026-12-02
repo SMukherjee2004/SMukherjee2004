@@ -4,14 +4,14 @@ An Engineering graduate and a constant learner, who loves to solve problems. Her
 
 ---
 
-### Tech stack I have already worked with:
+### Tech stack I currently work with:
 
-**Languages & Data :**
+**Languages :**
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**ML / Deep Learning :**
+**ML / DL :**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Transformers](https://img.shields.io/badge/🤗%20Transformers-FFD21E?style=flat-square)
@@ -32,7 +32,7 @@ An Engineering graduate and a constant learner, who loves to solve problems. Her
 
 I also try to maintain a few repositories of study materials that I follow(ed) or wished existed. Feel free to check them out [here](https://example.com).
 
-Outside of tech, I love reading and writing fiction. I am a huge fan of classic Bengali literature :\).
+Outside of tech, I love reading and writing fiction. I am a huge fan of classic Bengali literature✨
 
 Want to discuss about my projects or recommend a good fiction? Ping me here: 
 
